@@ -18,6 +18,16 @@ STD_Repo/
 └── README.md
 ```
 
+## GitHub 파일 생성 방법
+
+1. `STD_Repo` 리포지토리에서 본인 폴더(이니셜)로 이동합니다.
+2. **Add file → Create new file**을 선택합니다.
+3. 파일명을 `YYMMDD.md` 형식으로 입력합니다.
+4. 아래 작성 양식을 참고하여 내용을 작성합니다.
+5. **Commit changes...**를 클릭합니다.
+6. 커밋 메시지를 입력하고 **Commit directly to the main branch**를 선택한 후 **Commit changes**를 클릭합니다.
+
+
 ## 작성 양식
 
 아래 항목을 참고하여 자유롭게 작성합니다.
